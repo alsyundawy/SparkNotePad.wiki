@@ -17,6 +17,7 @@
 - **[07. Platform Matrix](07-Platform-Support-Matrix)**
 - **[08. Building from Source](08-Building-from-Source)**
 - **[09. Provenance & Heritage](09-Project-Provenance-and-Heritage)**
+- **[10. GPLv3 Compliance](10-GPLv3-Compliance-and-Licensing)**
 
 ---
 
@@ -31,6 +32,7 @@
 - **[07. Matriks Platform](07-Matriks-Dukungan-Platform)**
 - **[08. Kompilasi Sumber](08-Kompilasi-dari-Sumber)**
 - **[09. Asal-Usul & Warisan](09-Asal-Usul-dan-Warisan-Arsitektur)**
+- **[10. Kepatuhan GPLv3](10-Kepatuhan-Lisensi-GPLv3)**
 
 ---
 
