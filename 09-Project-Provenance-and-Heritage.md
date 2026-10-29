@@ -1,3 +1,5 @@
+<!-- markdownlint-disable-file MD013 MD033 -->
+
 # Project Provenance, Architectural Heritage & Evolution
 
 <p align="center">
@@ -6,7 +8,7 @@
 
 ---
 
-### 1. The Genesis & Technical Baseline
+## 1. The Genesis & Technical Baseline
 
 The technical foundation of SparkNotePad originates from the initial source code baseline imported at commit [`4eabd12beec7e0f05017a49e85198dd58362c3f9`](https://github.com/alsyundawy/SparkNotePad/commit/4eabd12beec7e0f05017a49e85198dd58362c3f9).
 
@@ -14,7 +16,7 @@ That foundational import established the early baseline scaffolding derived from
 
 ---
 
-### 2. The Evolution into SparkNotePad (v1.3.0+)
+## 2. The Evolution into SparkNotePad (v1.3.0+)
 
 Commencing with **version 1.3.0**, the project underwent a formal architectural and conceptual rebranding, adopting its permanent identity: **SparkNotePad**.
 
@@ -22,15 +24,16 @@ This milestone represented far more than a name change; it marked the transition
 
 ---
 
-### 3. Deep Gratitude to Original Contributors
+## 3. Deep Gratitude to Original Contributors
 
 We extend our profound, heartfelt gratitude and highest respect to:
+
 - **Justin Dailey ([@dail8859](https://github.com/dail8859))** and all past contributors of **NotepadNext**, whose elegant Qt GUI scaffolding, Scintilla integration paradigms, and cross-platform multi-tabbed editor architecture provided the indispensable bedrock upon which this project was initiated.
 - **Neil Hodgson & the Scintilla/Lexilla Community**, whose world-class editing engine continues to deliver unbeatable sub-millisecond line-rendering performance.
 
 ---
 
-### 4. Why an Independent Project Rather Than a Persistent Git Fork?
+## 4. Why an Independent Project Rather Than a Persistent Git Fork?
 
 A deliberate and conscious decision was made to establish SparkNotePad as an independent, standalone project rather than maintaining it as a continuous git fork of NotepadNext. The key architectural, philosophical, and operational rationales include:
 

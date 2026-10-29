@@ -1,3 +1,5 @@
+<!-- markdownlint-disable-file MD013 MD033 -->
+
 # Asal-Usul Proyek, Warisan Arsitektur & Evolusi
 
 <p align="center">
@@ -6,7 +8,7 @@
 
 ---
 
-### 1. Awal Mula & Basis Kode Fondasional
+## 1. Awal Mula & Basis Kode Fondasional
 
 Fondasi teknis dan historis repositori ini berakar dari impor *source code* awal yang tercatat pada commit [`4eabd12beec7e0f05017a49e85198dd58362c3f9`](https://github.com/alsyundawy/SparkNotePad/commit/4eabd12beec7e0f05017a49e85198dd58362c3f9).
 
@@ -14,7 +16,7 @@ Impor fondasional tersebut menjadi landasan rancangan awal yang diturunkan dari 
 
 ---
 
-### 2. Transformasi Menjadi SparkNotePad (v1.3.0+)
+## 2. Transformasi Menjadi SparkNotePad (v1.3.0+)
 
 Mulai rilis **versi 1.3.0**, proyek ini secara resmi mengalami *rebranding* arsitektur dan konseptual dengan menetapkan identitas permanennya: **SparkNotePad**.
 
@@ -22,15 +24,16 @@ Transformasi ini bukan sekadar pergantian nama, melainkan lompatan paradigma men
 
 ---
 
-### 3. Rasa Terima Kasih Mendalam kepada Kontributor Asli
+## 3. Rasa Terima Kasih Mendalam kepada Kontributor Asli
 
 Kami menyampaikan apresiasi dan rasa terima kasih yang sebesar-besarnya dengan penuh rasa hormat kepada:
+
 - **Justin Dailey ([@dail8859](https://github.com/dail8859))** dan seluruh kontributor **NotepadNext**, yang telah membangun kerangka GUI Qt yang elegan, integrasi engine Scintilla, serta konsep editor multi-tab lintas platform yang menjadi pijakan awal proyek ini.
 - **Neil Hodgson & Komunitas Scintilla/Lexilla**, yang terus menyediakan engine penyuntingan teks kelas dunia dengan kecepatan perenderan sub-milidetik yang tak tertandingi.
 
 ---
 
-### 4. Alasan Memilih Proyek Mandiri Dibandingkan Mempertahankan Fork Git
+## 4. Alasan Memilih Proyek Mandiri Dibandingkan Mempertahankan Fork Git
 
 Keputusan untuk membangun SparkNotePad sebagai proyek mandiri (*independent project*) dan bukan sekadar *fork* berkelanjutan dari NotepadNext diambil secara sadar dan matang atas dasar pertimbangan arsitektur, filosofi produk, dan kepraktisan:
 

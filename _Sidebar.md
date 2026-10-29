@@ -1,10 +1,12 @@
-### ⚡ SparkNotePad Wiki
+<!-- markdownlint-disable-file MD001 MD041 -->
+
+# ⚡ SparkNotePad Wiki
 
 **[🏠 Home / Beranda](Home)**
 
 ---
 
-#### 🇬🇧 English Documentation
+## 🇬🇧 English Documentation
 
 - **[01. Getting Started](01-Getting-Started)**
 - **[02. Feature Overview](02-Feature-Overview)**
@@ -18,7 +20,7 @@
 
 ---
 
-#### 🇮🇩 Bahasa Indonesia
+## 🇮🇩 Bahasa Indonesia
 
 - **[01. Memulai Aplikasi](01-Memulai-SparkNotePad)**
 - **[02. Ikhtisar Fitur](02-Ikhtisar-Fitur)**
@@ -32,7 +34,7 @@
 
 ---
 
-#### 🔗 Quick Links
+## 🔗 Quick Links
 
 - **[GitHub Repository](https://github.com/alsyundawy/SparkNotePad)**
 - **[Latest Releases (v1.3.7)](https://github.com/alsyundawy/SparkNotePad/releases/latest)**

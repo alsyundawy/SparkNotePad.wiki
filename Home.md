@@ -1,3 +1,5 @@
+<!-- markdownlint-disable-file MD013 MD033 -->
+
 # Welcome to the SparkNotePad Documentation Wiki
 
 <p align="center">
