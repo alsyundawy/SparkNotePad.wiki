@@ -28,6 +28,7 @@
 6. **[[06. Keyboard Shortcuts Quick Reference|06-Keyboard-Shortcuts]]**: Comprehensive cross-platform hotkeys for macOS, Linux, and Windows.
 7. **[[07. Platform Support Matrix|07-Platform-Support-Matrix]]**: Operating system compatibility matrix spanning macOS 11–26 (Apple Silicon & Intel), Ubuntu, Debian, Fedora, openSUSE, and FreeBSD.
 8. **[[08. Building from Source|08-Building-from-Source]]**: Compiling SparkNotePad natively using CMake, Ninja, and Qt 6.
+9. **[[09. Project Provenance, Architectural Heritage & Evolution|09-Project-Provenance-and-Heritage]]**: Initial baseline commit (`4eabd12`), evolution into SparkNotePad (v1.3.0+), gratitude to NotepadNext contributors, and rationale for an independent standalone project.
 
 ---
 
@@ -45,6 +46,7 @@
 6. **[[06. Daftar Lengkap Pintasan Keyboard|06-Daftar-Pintasan-Keyboard]]**: Panduan tombol pintas lintas sistem untuk macOS, Linux, dan Windows.
 7. **[[07. Matriks Dukungan Platform Sistem Operasi|07-Matriks-Dukungan-Platform]]**: Kompatibilitas platform mencakup macOS 11–26 (Apple Silicon & Intel), Ubuntu, Debian, Fedora, openSUSE, dan FreeBSD.
 8. **[[08. Panduan Kompilasi dari Kode Sumber|08-Kompilasi-dari-Sumber]]**: Langkah-langkah build native menggunakan CMake, Ninja, dan Qt 6.
+9. **[[09. Asal-Usul Proyek, Warisan Arsitektur & Evolusi|09-Asal-Usul-dan-Warisan-Arsitektur]]**: Impor basis kode awal (`4eabd12`), transformasi nama (v1.3.0+), rasa terima kasih kontributor NotepadNext, dan alasan memilih proyek mandiri.
 
 ---
 

@@ -14,6 +14,7 @@
 - **[06. Keyboard Shortcuts](06-Keyboard-Shortcuts)**
 - **[07. Platform Matrix](07-Platform-Support-Matrix)**
 - **[08. Building from Source](08-Building-from-Source)**
+- **[09. Provenance & Heritage](09-Project-Provenance-and-Heritage)**
 
 ---
 
@@ -27,6 +28,7 @@
 - **[06. Pintasan Keyboard](06-Daftar-Pintasan-Keyboard)**
 - **[07. Matriks Platform](07-Matriks-Dukungan-Platform)**
 - **[08. Kompilasi Sumber](08-Kompilasi-dari-Sumber)**
+- **[09. Asal-Usul & Warisan](09-Asal-Usul-dan-Warisan-Arsitektur)**
 
 ---
 
