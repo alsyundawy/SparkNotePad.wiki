@@ -1,12 +1,10 @@
-<!-- markdownlint-disable-file MD001 MD041 -->
-
-# ⚡ SparkNotePad Wiki
+### ⚡ SparkNotePad Wiki
 
 **[🏠 Home / Beranda](Home)**
 
 ---
 
-## 🇬🇧 English Documentation
+#### 🇬🇧 English Documentation
 
 - **[01. Getting Started](01-Getting-Started)**
 - **[02. Feature Overview](02-Feature-Overview)**
@@ -16,12 +14,10 @@
 - **[06. Keyboard Shortcuts](06-Keyboard-Shortcuts)**
 - **[07. Platform Matrix](07-Platform-Support-Matrix)**
 - **[08. Building from Source](08-Building-from-Source)**
-- **[09. Provenance & Heritage](09-Project-Provenance-and-Heritage)**
-- **[10. GPLv3 Compliance](10-GPLv3-Compliance-and-Licensing)**
 
 ---
 
-## 🇮🇩 Bahasa Indonesia
+#### 🇮🇩 Bahasa Indonesia
 
 - **[01. Memulai Aplikasi](01-Memulai-SparkNotePad)**
 - **[02. Ikhtisar Fitur](02-Ikhtisar-Fitur)**
@@ -31,12 +27,10 @@
 - **[06. Pintasan Keyboard](06-Daftar-Pintasan-Keyboard)**
 - **[07. Matriks Platform](07-Matriks-Dukungan-Platform)**
 - **[08. Kompilasi Sumber](08-Kompilasi-dari-Sumber)**
-- **[09. Asal-Usul & Warisan](09-Asal-Usul-dan-Warisan-Arsitektur)**
-- **[10. Kepatuhan GPLv3](10-Kepatuhan-Lisensi-GPLv3)**
 
 ---
 
-## 🔗 Quick Links
+#### 🔗 Quick Links
 
 - **[GitHub Repository](https://github.com/alsyundawy/SparkNotePad)**
 - **[Latest Releases (v1.3.7)](https://github.com/alsyundawy/SparkNotePad/releases/latest)**
